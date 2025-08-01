@@ -1,0 +1,55 @@
+﻿capital = 16 # Paris
+
+oob = "FRA_1950"
+
+set_politics = {
+	ruling_party = liberalism
+	last_election = "1933.3.5"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	liberalism = 100
+}
+
+create_faction = european_union
+add_to_faction = FRA
+add_to_faction = ENG
+add_to_faction = HAN
+add_to_faction = WLS
+add_to_faction = NIR
+add_to_faction = SCO
+add_to_faction = OLD
+add_to_faction = GAM
+add_to_faction = SIE
+add_to_faction = GHA
+add_to_faction = TOG
+add_to_faction = DAH
+add_to_faction = NGA
+add_to_faction = EGY
+add_to_faction = SUD
+add_to_faction = KEN
+add_to_faction = UGA
+add_to_faction = TZN
+add_to_faction = MLW
+add_to_faction = ZAM
+add_to_faction = ZIM
+add_to_faction = SAF
+add_to_faction = BCR
+add_to_faction = OMA
+add_to_faction = NGR
+add_to_faction = BOM
+add_to_faction = SPR
+add_to_faction = POR
+add_to_faction = ITA
+add_to_faction = EUP
+add_to_faction = AUS
+
+recruit_character = FRA_richard_von_coudenhove_kalergi
+
+set_autonomy = {
+	target = AZA
+	autonomous_state = autonomy_condominium
+	freedom_level = 0.2
+}
+
